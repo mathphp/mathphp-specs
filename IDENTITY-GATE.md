@@ -50,5 +50,6 @@ publication approval. PHP 8.3 remains unavailable locally and requires remote
 CI evidence before a release. Do not publish, tag, or advertise a package
 release without that evidence and separate explicit approval.
 
-This directory is not a Git repository. Git initialization, publication,
-tagging, and pushing remain separate actions requiring explicit approval.
+These specifications are published in the `mathphp/mathphp-specs` repository.
+Publishing or tagging a release remains a separate action requiring explicit
+approval.
